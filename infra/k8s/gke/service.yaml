@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: graceful-perlman-e40672cbd5-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: graceful-perlman-e40672cbd5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
